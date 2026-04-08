@@ -1,0 +1,112 @@
+
+[2026-04-08 15:34:40.952809]
+Name: chrome.exe
+PID: 5584
+Path: C:\Program Files\Google\Chrome\Application\chrome.exe
+Memory: 230.06 MB
+Risk: MEDIUM
+Reasons:
+ - High memory usage
+----------------------------------------
+
+[2026-04-08 15:45:52.787205]
+Name: chrome.exe
+PID: 10760
+Path: C:\Program Files\Google\Chrome\Application\chrome.exe
+Memory: 210.32 MB
+Risk: MEDIUM
+Reasons:
+ - High memory usage
+----------------------------------------
+
+[2026-04-08 15:48:52.849794]
+Name: chrome.exe
+PID: 9520
+Path: C:\Program Files\Google\Chrome\Application\chrome.exe
+Memory: 233.44 MB
+Risk: MEDIUM
+Reasons:
+ - High memory usage
+----------------------------------------
+
+[2026-04-08 15:50:53.213405]
+Name: chrome.exe
+PID: 2108
+Path: C:\Program Files\Google\Chrome\Application\chrome.exe
+Memory: 209.96 MB
+Risk: MEDIUM
+Reasons:
+ - High memory usage
+----------------------------------------
+
+[2026-04-08 15:52:53.364700]
+Name: chrome.exe
+PID: 10700
+Path: C:\Program Files\Google\Chrome\Application\chrome.exe
+Memory: 209.45 MB
+Risk: MEDIUM
+Reasons:
+ - High memory usage
+----------------------------------------
+
+[2026-04-08 15:54:53.372504]
+Name: chrome.exe
+PID: 6376
+Path: C:\Program Files\Google\Chrome\Application\chrome.exe
+Memory: 209.45 MB
+Risk: MEDIUM
+Reasons:
+ - High memory usage
+----------------------------------------
+
+[2026-04-08 15:56:53.392757]
+Name: chrome.exe
+PID: 1392
+Path: C:\Program Files\Google\Chrome\Application\chrome.exe
+Memory: 206.8 MB
+Risk: MEDIUM
+Reasons:
+ - High memory usage
+----------------------------------------
+
+[2026-04-08 16:05:19.601793]
+Name: Git-2.53.0.2-64-bit (2).tmp
+PID: 8468
+Path: C:\Users\HYPERV~1\AppData\Local\Temp\is-67F7GP83JG.tmp\Git-2.53.0.2-64-bit (2).tmp
+Memory: 26.23 MB
+Risk: HIGH
+Reasons:
+ - Executed from suspicious directory
+ - Executed from suspicious directory
+----------------------------------------
+
+[2026-04-08 16:06:38.045329]
+Name: _unins.tmp
+PID: 6940
+Path: C:\Users\HYPERV~1\AppData\Local\Temp\is-I8L4JU33H5-uninstall.tmp\_unins.tmp
+Memory: 21.73 MB
+Risk: HIGH
+Reasons:
+ - Executed from suspicious directory
+ - Executed from suspicious directory
+----------------------------------------
+
+[2026-04-08 16:07:19.402622]
+Name: chrome.exe
+PID: 1000
+Path: C:\Program Files\Google\Chrome\Application\chrome.exe
+Memory: 223.89 MB
+Risk: MEDIUM
+Reasons:
+ - High memory usage
+----------------------------------------
+
+[2026-04-08 16:11:21.384459]
+Name: chrome.exe
+PID: 11984
+Path: C:\Program Files\Google\Chrome\Application\chrome.exe
+Memory: 209.59 MB
+Risk: MEDIUM
+Reasons:
+ - High memory usage
+----------------------------------------
